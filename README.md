@@ -37,7 +37,7 @@ Standard Large Language Models degrade rapidly when confronted with dense enterp
   Deconstructing mid-context attention decay (The Hall Analogy), stochastic drift, hallucination dynamics under memory saturation, retrieval boundaries, sycophancy, and semantic injection vulnerabilities.  
   * **Methodology:** Developed through deep dialectic human-AI architectural sessions. Complex failure modes and probabilistic breakdown boundaries are jointly dissected and mapped into clear, grounded mental models and tangible operational analogies—making low-level hardware constraints and context collapse transparent to both technical leads and cross-functional decision-makers. Contains pure architectural requirements and risk analyses without unverified runtime bloat.
 
-* 🔍 **[Recursive-Logic-Core / Forensic-System-Analysis](https://github.com/Recursive-Logic-Core/Forensic-System-Analysis)**  
+* 🔍 **[Recursive-Logic-Core / system-analysis](https://github.com/Recursive-Logic-Core/system-analysis)**  
   *Algorithmic stress-testing & recursive signal extraction on historical & cryptographic anomalies (unsolved benchmarks):*  
   Rongorongo Reverse Boustrophedon (Socio-Kinetic & Biomechanical Dual-Reader Model), Dorabella, Kryptos K5, Voynich, and Phaistos. Proving deterministic recursive signal extraction from extreme informational fragmentation without claiming historical decipherment.  
   * **Methodology:** Conceived and directed through human first-principles hypotheses (material boundaries, ergonomics, kinematics, and operational context). High-tier AI models serve not as speculative knowledge generators, but strictly as high-speed computational inference, parsing, and matrix-correlation tools to test and model these structural assumptions.
