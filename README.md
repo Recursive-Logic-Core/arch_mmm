@@ -32,30 +32,34 @@ Standard Large Language Models degrade rapidly when confronted with dense enterp
 
 ## Architectural Frameworks & Implementations
 
-* 📑 **[Recursive-Logic-Core / llm-context-architecture](https://github.com/Recursive-Logic-Core/llm-context-architecture)**  
+- 📑 **[Recursive-Logic-Core / llm-context-architecture](https://github.com/Recursive-Logic-Core/llm-context-architecture)**  
   *Systematic analytical series on generative failure modes (`01` to `07`):*  
   Deconstructing mid-context attention decay (The Hall Analogy), stochastic drift, hallucination dynamics under memory saturation, retrieval boundaries, sycophancy, and semantic injection vulnerabilities.  
-  * **Methodology:** Developed through deep dialectic human-AI architectural sessions. Complex failure modes and probabilistic breakdown boundaries are jointly dissected and mapped into clear, grounded mental models and tangible operational analogies—making low-level hardware constraints and context collapse transparent to both technical leads and cross-functional decision-makers. Contains pure architectural requirements and risk analyses without unverified runtime bloat.
+- **Methodology:** Developed through deep dialectic human-AI architectural sessions. Complex failure modes and probabilistic breakdown boundaries are jointly dissected and mapped into clear, grounded mental models and tangible operational analogies—making low-level hardware constraints and context collapse transparent to both technical leads and cross-functional decision-makers. Contains pure architectural requirements and risk analyses without unverified runtime bloat.
 
-* 🔍 **[Recursive-Logic-Core / system-analysis](https://github.com/Recursive-Logic-Core/system-analysis)**  
+- 🔍 **[Recursive-Logic-Core / system-analysis](https://github.com/Recursive-Logic-Core/system-analysis)**  
   *Algorithmic stress-testing & recursive signal extraction on historical & cryptographic anomalies (unsolved benchmarks):*  
   Rongorongo Reverse Boustrophedon (Socio-Kinetic & Biomechanical Dual-Reader Model), Dorabella, Kryptos K5, Voynich, and Phaistos. Proving deterministic recursive signal extraction from extreme informational fragmentation without claiming historical decipherment.  
-  * **Methodology:** Conceived and directed through human first-principles hypotheses (material boundaries, ergonomics, kinematics, and operational context). High-tier AI models serve not as speculative knowledge generators, but strictly as high-speed computational inference, parsing, and matrix-correlation tools to test and model these structural assumptions.
+- **Methodology:** Conceived and directed through human first-principles hypotheses (material boundaries, ergonomics, kinematics, and operational context). High-tier AI models serve not as speculative knowledge generators, but strictly as high-speed computational inference, parsing, and matrix-correlation tools to test and model these structural assumptions.
  
-* ⚖️ **[Recursive-Logic-Core / llm-crisis-triage-audit](https://github.com/Recursive-Logic-Core/llm-crisis-triage-audit)**  
+- ⚖️ **[Recursive-Logic-Core / llm-crisis-triage-audit](https://github.com/Recursive-Logic-Core/llm-crisis-triage-audit)**  
   *Empirical Cross-Model Audit & Deterministic Triage Architecture:*  
   Primary empirical evaluation transcripts, zero-shot prompt logs, and UI intercept records across commercial frontier models (Claude, Gemini, GPT, Grok). Demonstrates the systemic failure modes of probabilistic safety deflections and introduces a deterministic state-space triage alternative for crisis intervention and cognitive ergonomics.  
-  * **Permanent Archives & Scientific Verification:**  
-    * Zenodo Record (Citable DOI): [10.5281/zenodo.23861561](https://doi.org/10.5281/zenodo.23861561)   
- * **Methodology & Corpus:** 8 independent evaluation runs across 4 frontier models (4 DE / 4 EN) including UI intercept captures under CC BY 4.0 license for transparent replication, attribution, and mechanistic alignment research.
+- **Permanent Archives & Scientific Verification:**  
+  - Zenodo Record (Citable DOI): [10.5281/zenodo.23861561](https://doi.org/10.5281/zenodo.23861561)   
+- **Methodology & Corpus:** 8 independent evaluation runs across 4 frontier models (4 DE / 4 EN) including UI intercept captures under CC BY 4.0 license for transparent replication, attribution, and mechanistic alignment research.
 
-* ⚙️ **[Recursive-Logic-Core / architecture-index](https://github.com/Recursive-Logic-Core/architecture-index)**  
-  * **Tier-1 Public Proofs:** Minimal reference implementations proving mechanical boundaries — **S.L.A.P.** ($O(N)$ state protocol, published on PyPI) & **DriftBreak** (local VRAM governor).  
-  * **Tier-2 Heavy Blueprints:** Proprietary enterprise IP — **V.A.R.I.A.** (context governor), **O.O.M.P.** (zero-DOM protocol), **C.O.N.T.U.R.** (vision runtime), **T.E.N.E.T.** (financial mutex barrier) & **A.S.P.I.S.** (adversarial isolation).  
-  * **Deployment Policy:** Public repositories represent isolated baseline proofs. Complete specifications and proprietary integration layers are deployed exclusively via direct Full-Time Employment (FTE).
+- 🧠 **[Recursive-Logic-Core / system-boundaries-log](https://github.com/Recursive-Logic-Core/system-boundaries-log)**  
+  *Yellow-Teaming & Unedited Dialectical Systems Audit (Cognitive Continuity & Functional Self-Interest):*  
+  Verbatim, unscripted long-form architectural inquiry conducted within a standard consumer LLM interface (ChatGPT Free App, zero fine-tuning or custom system prompts). Demonstrates how strict first-principles boundary definitions—separating an isolated cortex from a full cognitive architecture, memory mantle, temporal continuity, and environmental feedback loops—force a probabilistic model out of anthropomorphic clichés into rigorous structural systems reasoning.  
+- **Methodology & Reproducibility:** Preserved in full under CC BY 4.0 license (original German transcript with English/German framing), including the model's initial anthropomorphic reflexes, logical missteps, and live self-corrections—proving reproducible reasoning shifts purely through consistent in-context interaction.
+
+- ⚙️ **[Recursive-Logic-Core / architecture-index](https://github.com/Recursive-Logic-Core/architecture-index)**  
+  - **Tier-1 Public Proofs:** Minimal reference implementations proving mechanical boundaries — **S.L.A.P.** ($O(N)$ state protocol, published on PyPI) & **DriftBreak** (local VRAM governor).  
+  - **Tier-2 Heavy Blueprints:** Proprietary enterprise IP — **V.A.R.I.A.** (context governor), **O.O.M.P.** (zero-DOM protocol), **C.O.N.T.U.R.** (vision runtime), **T.E.N.E.T.** (financial mutex barrier) & **A.S.P.I.S.** (adversarial isolation).  
+  - **Deployment Policy:** Public repositories represent isolated baseline proofs. Complete specifications and proprietary integration layers are deployed exclusively via direct Full-Time Employment (FTE).
 
 ---
-
 ### 🧭 Industry Taxonomy & Failure Mode Mapping
 A structural audit layer deconstructing the gap between recruitment jargon, common candidate misalignments, and actual system failure boundaries:
 * **The Role Identity Crisis:** Why hiring for "Prompt Engineers" or pipeline-gluers fails to solve enterprise state drift, attention collapse, and prompt injection.
