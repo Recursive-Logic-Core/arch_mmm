@@ -22,7 +22,7 @@ Standard Large Language Models degrade rapidly when confronted with dense enterp
 - 📘 **The End of the Toy Paradigm: Why the AI-Originator Is the True Architect**  
   *(Original German Edition: "Das Ende des Spielzeug-Paradigmas: Warum der AI-Originator der echte Architekt ist" — Arch MMM, Nov 2026)*  
   *Foundational technical monograph unifying Transformer failure mechanics, cross-model empirical audits, and deterministic runtime governance:*  
-- **Core Architecture & Scope:** Dissects the 7 mechanical failure modes of Transformer architectures, uncalibrated default-mode audits across frontier models (Claude, Gemini, GPT, Grok), dialectical Human-AI Tandem protocols, and blind reverse-auditing workflows—including the formal **S.L.A.P. v1.0** $O(N)$ state serialization specification.  
+- **Core Architecture & Scope:** Dissects the 7 mechanical failure modes of Transformer architectures, uncalibrated default-mode audits across frontier models (Claude, Gemini, GPT, Grok), dialectical Human-AI Tandem protocols, and blind reverse-auditing workflows—including the formal **S.L.A.P.** $O(N)$ state serialization specification.  
 - **Editions & Identifiers:**  
   - German Paperback (Published Nov 28, 2026): ASIN `B0HT46YSCG`  
   - German Kindle Edition (Release Dec 1, 2026): ASIN `B0GZWFBHRG`  
