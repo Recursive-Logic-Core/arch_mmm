@@ -30,7 +30,7 @@ At first glance, enterprise LLM context architecture, forensic signal reconstruc
 2. **How I Work With AI Directly & Indirectly (Human-AI Tandem):**  
    I do not treat AI as an oracle or an auto-pilot. In `system-boundaries-log`, you see raw, unscripted boundary framing forcing a standard consumer LLM out of clichés into structural reasoning. In `system-analysis` and `architecture-index`, AI operates strictly as a high-speed inference, parsing, and syntactic-translation layer under human architectural direction and verification.
 3. **Why This Saves Cost & Prevents Failure (Foundation vs. Cosmetic Build-Out):**  
-   `S.L.A.P.` and `DriftBreak` are deliberately minimal baseline proofs—showing *that* structural ingestion and state pruning work before inference even begins. They are the entry point, not the ceiling. Full enterprise-grade control layers (`architecture-index`, Tier-2) are custom-architected specifically for an organization's stack, latency, and compliance boundaries—never dumped as generic public templates.
+   `S.L.A.P.` and `DriftBreak` are deliberately minimal baseline proofs—showing *that* structural ingestion and state pruning work before inference even begins. They are the entry point, not the ceiling. The named Tier-2 frameworks documented in `architecture-index` show the architectural depth beyond those two baselines, but remain strictly pre-existing proprietary IP—neither open-sourced nor automatically bundled into a standard employment contract. Bringing any of that pre-existing IP into an organization is a separate, deliberate decision based on mutual fit and terms.
 
 ---
 
