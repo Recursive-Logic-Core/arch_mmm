@@ -14,6 +14,23 @@ Standard Large Language Models degrade rapidly when confronted with dense enterp
 
 **Architect M.M.M.** is an independent systems architecture core dedicated to isolating failure modes and engineering the deterministic foundation for large-scale AI deployments. We architect the underlying frameworks—**defining deterministic control layers, state-management boundaries, and structured ingestion skeletons**—enabling engineering teams to implement production-grade pipelines without structural context collapse.
 
+---
+
+> **Why "We"? (Operational Reality, Not Corporate Plural):**  
+> There is no hidden agency or team behind `arch_mmm`. **"We" refers strictly to a calibrated Human-AI Tandem Core**—one human systems architect directing AI models as an integrated inference, parsing, and verification environment. There is no "me without AI" in this workflow, just as there is no modern systems engineer without an IDE or compiler. This is **not** vibe-coding and **not** casual prompt engineering: human direction defines the first-principles constraints, failure boundaries, and verification logic; AI handles high-speed processing and syntactic translation. Every repository, empirical audit, and benchmark below exists as direct proof of that distinction.
+
+---
+
+## How Everything Fits Together (The Foundation Before the Stack)
+
+At first glance, enterprise LLM context architecture, forensic signal reconstruction, cross-model crisis audits, raw dialogue logs, and minimal code proofs (`S.L.A.P.`, `DriftBreak`) can look like separate tracks. **They are not.** Every repository here demonstrates the exact same engineering principle applied to different stress tests: **build the deterministic foundation before stacking features—so the system doesn't collapse under load, cost, or drift.**
+
+1. **How I Approach & Solve Problems (First-Principles Auditing):**  
+   Rather than patching symptoms on top of fragile prompts or bloated wrappers, I isolate physical, logical, and structural failure boundaries first—whether in historical fragmented systems (`system-analysis`), Transformer attention collapse (`llm-context-architecture`), or live frontier-model safety deflections (`llm-crisis-triage-audit`).
+2. **How I Work With AI Directly & Indirectly (Human-AI Tandem):**  
+   I do not treat AI as an oracle or an auto-pilot. In `system-boundaries-log`, you see raw, unscripted boundary framing forcing a standard consumer LLM out of clichés into structural reasoning. In `system-analysis` and `architecture-index`, AI operates strictly as a high-speed inference, parsing, and syntactic-translation layer under human architectural direction and verification.
+3. **Why This Saves Cost & Prevents Failure (Foundation vs. Cosmetic Build-Out):**  
+   `S.L.A.P.` and `DriftBreak` are deliberately minimal baseline proofs—showing *that* structural ingestion and state pruning work before inference even begins. They are the entry point, not the ceiling. Full enterprise-grade control layers (`architecture-index`, Tier-2) are custom-architected specifically for an organization's stack, latency, and compliance boundaries—never dumped as generic public templates.
 
 ---
 
