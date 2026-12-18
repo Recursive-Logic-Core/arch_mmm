@@ -74,7 +74,7 @@ At first glance, enterprise LLM context architecture, forensic signal reconstruc
 - ⚙️ **[Recursive-Logic-Core / architecture-index](https://github.com/Recursive-Logic-Core/architecture-index)**  
   - **Tier-1 Public Proofs:** Minimal reference implementations proving mechanical boundaries — **S.L.A.P.** ($O(N)$ state protocol, published on PyPI) & **DriftBreak** (local VRAM governor).  
   - **Tier-2 Heavy Blueprints:** Proprietary enterprise IP — **V.A.R.I.A.** (context governor), **O.O.M.P.** (zero-DOM protocol), **C.O.N.T.U.R.** (vision runtime), **T.E.N.E.T.** (financial mutex barrier) & **A.S.P.I.S.** (adversarial isolation).  
-  - **Deployment Policy:** Public repositories represent isolated baseline proofs. Complete specifications and proprietary integration layers are deployed exclusively via direct Full-Time Employment (FTE).
+  - **Deployment Policy:** Public repositories represent isolated baseline proofs. Direct Full-Time Employment (FTE) is the sole channel through which these architectures are deployed—never sold as off-the-shelf products or freelance deliverables—though access to pre-existing Tier-2 proprietary IP remains a separate decision based on mutual fit and dedicated terms, not an automatic entitlement.
 
 ---
 ### 🧭 Industry Taxonomy & Failure Mode Mapping
